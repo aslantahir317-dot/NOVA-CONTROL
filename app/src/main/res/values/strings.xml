@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NOVA CONTROL</string>
+    <string name="accessibility_description">NOVA CONTROL test service. It does not read screen content or perform actions automatically.</string>
+</resources>
